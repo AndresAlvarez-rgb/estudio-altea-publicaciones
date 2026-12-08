@@ -24,3 +24,5 @@ npm run build
 ```
 
 El resultado queda en `dist/`.
+
+Las fotos y tipografías de la primera carga están en `assets-b64/` (texto) y se decodifican a `public/` al construir. Para agregar o cambiar una imagen después, basta con dejar el archivo en `public/final/` o `public/fotos/` y subirlo a `main`.
