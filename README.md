@@ -1,2 +1,26 @@
-# estudio-altea-publicaciones
-Revisión de publicaciones de Estudio Altea. Cada push a main se publica en GitHub Pages.
+# Estudio Altea · Revisión de publicaciones
+
+Sitio estático para que Andres Alvarez revise, corrija y apruebe las piezas de Instagram, Historias, Facebook y LinkedIn de la semana del 7 al 11 de diciembre de 2026 antes de publicarlas en Odoo.
+
+Nada se publica desde aquí. Los cambios quedan en el navegador.
+
+Dirección en vivo: https://andresalvarez-rgb.github.io/estudio-altea-publicaciones/
+
+## Cómo actualizar
+
+Cada vez que se sube un cambio a la rama `main`, GitHub Actions vuelve a construir la app y la publica en GitHub Pages, en uno o dos minutos.
+
+## Uso local
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+El resultado queda en `dist/`.
